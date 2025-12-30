@@ -1,0 +1,288 @@
+﻿flutter : Package fil
+e_picker:linux refere
+nces file_picker:linu
+x as the default plug
+in, but it does not p
+rovide an inline impl
+ementation.
+At line:1 char:1
++ flutter analyze > a
+nalyze_output.txt 2>&
+1
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Package   
+  file_pi...imple    
+mentation.:Strin    g
+) [], RemoteExc    ep
+tion
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: l
+inux: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: linux:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:m
+acos references file_
+picker:macos as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: m
+acos: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: macos:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:w
+indows references fil
+e_picker:windows as t
+he default plugin, bu
+t it does not provide
+ an inline implementa
+tion.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: w
+indows: default_packa
+ge: file_picker` or a
+dd an inline implemen
+tation to file_picker
+ via `platforms: wind
+ows:` `pluginClass` o
+r `dartPluginClass`.
+
+Package file_picker:l
+inux references file_
+picker:linux as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: l
+inux: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: linux:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:m
+acos references file_
+picker:macos as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: m
+acos: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: macos:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:w
+indows references fil
+e_picker:windows as t
+he default plugin, bu
+t it does not provide
+ an inline implementa
+tion.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: w
+indows: default_packa
+ge: file_picker` or a
+dd an inline implemen
+tation to file_picker
+ via `platforms: wind
+ows:` `pluginClass` o
+r `dartPluginClass`.
+
+Package file_picker:l
+inux references file_
+picker:linux as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: l
+inux: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: linux:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:m
+acos references file_
+picker:macos as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: m
+acos: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: macos:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:w
+indows references fil
+e_picker:windows as t
+he default plugin, bu
+t it does not provide
+ an inline implementa
+tion.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: w
+indows: default_packa
+ge: file_picker` or a
+dd an inline implemen
+tation to file_picker
+ via `platforms: wind
+ows:` `pluginClass` o
+r `dartPluginClass`.
+
+Package file_picker:l
+inux references file_
+picker:linux as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: l
+inux: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: linux:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:m
+acos references file_
+picker:macos as the d
+efault plugin, but it
+ does not provide an 
+inline implementation
+.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: m
+acos: default_package
+: file_picker` or add
+ an inline implementa
+tion to file_picker v
+ia `platforms: macos:
+` `pluginClass` or `d
+artPluginClass`.
+
+Package file_picker:w
+indows references fil
+e_picker:windows as t
+he default plugin, bu
+t it does not provide
+ an inline implementa
+tion.
+Ask the maintainers o
+f file_picker to eith
+er avoid referencing 
+a default implementat
+ion via `platforms: w
+indows: default_packa
+ge: file_picker` or a
+dd an inline implemen
+tation to file_picker
+ via `platforms: wind
+ows:` `pluginClass` o
+r `dartPluginClass`.
+
+Analyzing mobile_app...                                         
+
+   info - 'useInheritedMediaQuery' is deprecated and shouldn't be used. Remove this parameter as it is now ignored. MaterialApp never introduces its own MediaQuery; the View widget takes care of that. This feature was deprecated after v3.7.0-29.0.pre - lib\main.dart:23:7 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_detail_screen.dart:247:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_detail_screen.dart:279:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_detail_screen.dart:314:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_detail_screen.dart:423:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_list_screen.dart:102:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_list_screen.dart:103:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:184:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:354:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:355:33 - deprecated_member_use
+warning - Unused import: '../models/user_model.dart' - lib\screens\login_screen.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:111:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:160:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:162:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ticket_detail_screen.dart:57:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ticket_list_screen.dart:68:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ticket_list_screen.dart:69:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ticket_list_screen.dart:80:63 - deprecated_member_use
+warning - Unused import: 'dart:math' - lib\services\socket_service.dart:2:8 - unused_import
+warning - Unused import: 'package:mobile_app/models/message_model.dart' - lib\services\socket_service.dart:3:8 - unused_import
+warning - Unused import: 'package:mobile_app/models/contact_model.dart' - lib\services\socket_service.dart:4:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\services\socket_service.dart:44:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\socket_service.dart:50:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\socket_service.dart:60:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\socket_service.dart:62:7 - avoid_print
+
+25 issues found. (ran
+ in 4.4s)
